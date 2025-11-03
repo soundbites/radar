@@ -3,105 +3,105 @@
     "name": "Kotlin Multiplatform (KMP)",
     "ring": "ADOPT",
     "quadrant": "platforms",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Kotlin Multiplatform has matured significantly and allows sharing business logic across Android, iOS, and other platforms while maintaining native UI. With stable releases and growing ecosystem support, it's become a viable choice for cross-platform development without compromising on native performance or capabilities."
   },
   {
     "name": "Jetpack Compose",
     "ring": "ADOPT",
     "quadrant": "languages-and-frameworks",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Google's modern declarative UI toolkit for Android has become the recommended approach for building native Android UIs. It simplifies UI development, reduces boilerplate, and provides better state management compared to traditional View-based systems. The ecosystem and tooling support have reached production-ready maturity."
   },
   {
     "name": "SwiftUI",
     "ring": "ADOPT",
     "quadrant": "languages-and-frameworks",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Apple's declarative framework for building user interfaces across all Apple platforms. SwiftUI has evolved rapidly and is now suitable for production applications, offering a modern development experience with live previews, better state management, and reduced code complexity compared to UIKit."
   },
   {
     "name": "Swift Package Manager (SPM)",
     "ring": "ADOPT",
     "quadrant": "tools",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Apple's official dependency manager has become the preferred choice for managing Swift dependencies. With improved Xcode integration, better performance, and widespread adoption by the iOS community, SPM has largely replaced CocoaPods and Carthage for new projects."
   },
   {
     "name": "Gradle",
     "ring": "ADOPT",
     "quadrant": "tools",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "The standard build system for Android development, offering powerful dependency management, build configuration, and plugin ecosystem. Gradle's flexibility and performance optimizations (build cache, configuration cache) make it essential for modern Android projects."
   },
   {
     "name": "Detekt",
     "ring": "ADOPT",
     "quadrant": "tools",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "A static code analysis tool for Kotlin that helps maintain code quality by detecting code smells, potential bugs, and style violations. Detekt is highly configurable and integrates seamlessly into CI/CD pipelines, making it essential for Kotlin-based Android and KMP projects."
   },
   {
     "name": "SwiftLint",
     "ring": "ADOPT",
     "quadrant": "tools",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "A widely-adopted linting tool for Swift that enforces style conventions and helps catch potential errors. SwiftLint integrates well with Xcode and CI/CD systems, providing automated code quality checks for iOS projects with customizable rules."
   },
   {
     "name": "SonarQube/SonarCloud",
     "ring": "TRIAL",
     "quadrant": "tools",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Comprehensive code quality and security analysis platform that supports both Android (Kotlin/Java) and iOS (Swift/Objective-C) projects. While powerful for enterprise teams needing centralized quality metrics, teams should evaluate if the complexity justifies the benefits over simpler tools."
   },
   {
     "name": "OWASP Dependency-Track",
     "ring": "TRIAL",
     "quadrant": "tools",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "An open-source component analysis platform for identifying and managing risks in third-party dependencies. Increasingly important for mobile apps with complex dependency trees, it helps track vulnerabilities across Android and iOS dependencies, though setup and maintenance require investment."
   },
   {
     "name": "Swift",
     "ring": "ADOPT",
     "quadrant": "languages-and-frameworks",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Apple's modern, safe, and performant programming language is the standard for iOS, macOS, watchOS, and tvOS development. With continuous improvements in language features, performance, and interoperability, Swift remains the clear choice for Apple platform development."
   },
   {
     "name": "Swift for Android",
     "ring": "ASSESS",
     "quadrant": "platforms",
-    "isNew": true,
+    "isNew": "TRUE",
     "description": "An experimental approach to using Swift for Android development, either through tools like SCADE or direct Swift compilation for Android. While technically possible, the ecosystem is immature, tooling is limited, and Kotlin Multiplatform offers a more practical cross-platform solution. Worth watching but not production-ready for most teams."
   },
   {
     "name": "Compose Multiplatform",
     "ring": "TRIAL",
     "quadrant": "languages-and-frameworks",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "JetBrains' extension of Jetpack Compose to support iOS, desktop, and web platforms. It allows sharing UI code across platforms using Compose's declarative paradigm. While promising, iOS support is still maturing and teams should carefully evaluate trade-offs versus native SwiftUI."
   },
   {
     "name": "Kotlin",
     "ring": "ADOPT",
     "quadrant": "languages-and-frameworks",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Google's preferred language for Android development, offering null safety, concise syntax, and excellent Java interoperability. Kotlin is also the foundation for Kotlin Multiplatform, making it increasingly important for cross-platform mobile development strategies."
   },
   {
     "name": "Baseline Profiles",
     "ring": "ADOPT",
     "quadrant": "techniques",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Android optimization technique that provides ahead-of-time compilation hints to improve app startup time and runtime performance. Essential for apps targeting Android 9+ where startup performance is critical."
   },
   {
     "name": "Modularization",
     "ring": "ADOPT",
     "quadrant": "techniques",
-    "isNew": false,
+    "isNew": "FALSE",
     "description": "Architectural approach of breaking mobile apps into independent, reusable modules. Critical for large-scale mobile apps to improve build times, enable feature teams, and enforce architectural boundaries in both Android and iOS projects."
   }
 ]
